@@ -1,0 +1,20 @@
+# BattleDrop Pro - GitHub Starter
+
+PUBG e-spor platformu başlangıç dosyası.
+
+Özellikler:
+- Oyuncu profilleri
+- KD analizi
+- Harita analizi
+- Turnuvalar
+- Haberler
+- AI analiz sistemi
+- Leaderboard
+
+Teknolojiler:
+- Next.js
+- TypeScript
+- Prisma
+- PostgreSQL
+- Firebase Auth
+- OpenAI API
